@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EMBER &amp; DOUGH | 暗黑街頭漢堡 × 義式小點</title>
+    <meta
+      name="description"
+      content="EMBER &amp; DOUGH — 美式暗黑街頭粉碎漢堡與義式餐酒小點。提供繁中與英文雙語菜單、主廚推薦與門市營業資訊。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+TC:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- ====================================================================
+         導覽列 Header（可直接修改店名與連結文字）
+         ==================================================================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-logo">
+          <span class="brand-logo__mark">E&amp;D</span>
+          <span class="brand-logo__text">
+            <span class="brand-logo__name">EMBER &amp; DOUGH</span>
+            <span class="brand-logo__sub">
+              <span class="lang-zh">街頭漢堡 × 義式餐酒小館</span>
+              <span class="lang-en">STREET BURGERS × ITALIAN BITES</span>
+            </span>
+          </span>
+        </a>
+
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li>
+              <a href="#story">
+                <span class="lang-zh">品牌故事</span>
+                <span class="lang-en">Story</span>
+              </a>
+            </li>
+            <li>
+              <a href="#menu">
+                <span class="lang-zh">互動菜單</span>
+                <span class="lang-en">Menu</span>
+              </a>
+            </li>
+            <li>
+              <a href="#specials">
+                <span class="lang-zh">主廚活動與評價</span>
+                <span class="lang-en">Specials &amp; Reviews</span>
+              </a>
+            </li>
+            <li>
+              <a href="#visit">
+                <span class="lang-zh">門市資訊</span>
+                <span class="lang-en">Visit Us</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="lang-toggle"
+            class="lang-toggle"
+            aria-label="Switch language"
+          >
+            <span class="lang-toggle__pill" data-choice="zh">繁中</span>
+            <span>/</span>
+            <span class="lang-toggle__pill" data-choice="en">EN</span>
+          </button>
+
+          <a href="#menu" class="btn btn--primary btn--sm header-cta">
+            <span class="lang-zh">探索菜單</span>
+            <span class="lang-en">Explore Menu</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="開啟選單"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 手機版抽屜選單 -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-drawer__list">
+        <li>
+          <a href="#story">
+            <span class="lang-zh">品牌故事</span>
+            <span class="lang-en">OUR STORY</span>
+          </a>
+        </li>
+        <li>
+          <a href="#menu">
+            <span class="lang-zh">互動菜單</span>
+            <span class="lang-en">THE MENU</span>
+          </a>
+        </li>
+        <li>
+          <a href="#specials">
+            <span class="lang-zh">主廚推薦與評價</span>
+            <span class="lang-en">SPECIALS &amp; REVIEWS</span>
+          </a>
+        </li>
+        <li>
+          <a href="#visit">
+            <span class="lang-zh">門市與交通</span>
+            <span class="lang-en">LOCATION &amp; HOURS</span>
+          </a>
+        </li>
+      </ul>
+      <a href="#menu" class="btn btn--primary">
+        <span class="lang-zh">探索菜單</span>
+        <span class="lang-en">Explore Menu</span>
+      </a>
+    </div>
+
+    <main id="top">
+      <!-- ==================================================================
+           主視覺 Hero Section
+           ================================================================== -->
+      <section class="hero">
+        <div class="hero__media">
+          <img
+            src="./assets/hero-alt.jpg"
+            alt="EMBER & DOUGH 招牌炭火漢堡與暖橘燈光餐酒氛圍"
+          />
+        </div>
+
+        <div class="container">
+          <div class="hero__content">
+            <div class="hero__badge">
+              <span class="hero__badge-dot" aria-hidden="true"></span>
+              <span class="lang-zh">台北東區 · 深夜炭火漢堡 &amp; 義式小館</span>
+              <span class="lang-en">TAIPEI NIGHT KITCHEN · SMASH BURGERS &amp; ITALIAN PLATES</span>
+            </div>
+
+            <h1 class="hero__title">
+              <span class="lang-zh">
+                熾焰街頭<br />
+                <span class="hero__title-accent">粉碎牛堡 × 義式小點</span>
+              </span>
+              <span class="lang-en">
+                CHARRED CRUST.<br />
+                <span class="hero__title-accent">SMASHED BEEF.</span>
+              </span>
+            </h1>
+
+            <p class="hero__desc">
+              <span class="lang-zh">
+                高溫鑄鐵壓出焦脆蕾絲邊的熟成牛堡，碰撞羅馬街頭的辣味水管麵、松露炸飯球與煙燻內格羅尼。為夜晚而生的重拍食慾據點。
+              </span>
+              <span class="lang-en">
+                Crispy-edged dry-aged smash burgers collide with spicy Calabrian rigatoni, golden saffron arancini, and smoked Negronis. Built for late-night cravings.
+              </span>
+            </p>
+
+            <div class="hero__cta-group">
+              <a href="#menu" class="btn btn--primary">
+                <span class="lang-zh">探索菜單</span>
+                <span class="lang-en">Explore Menu</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="#visit" class="btn btn--outline">
+                <span class="lang-zh">查看門市與營業時間</span>
+                <span class="lang-en">Hours &amp; Location</span>
+              </a>
+            </div>
+
+            <div class="hero__stats">
+              <div>
+                <div class="hero__stat-val">260°C</div>
+                <div class="hero__stat-label">
+                  <span class="lang-zh">鑄鐵高溫瞬間鎖汁</span>
+                  <span class="lang-en">Cast-Iron Smash Sear</span>
+                </div>
+              </div>
+              <div>
+                <div class="hero__stat-val">48H</div>
+                <div class="hero__stat-label">
+                  <span class="lang-zh">低溫發酵手工麵糰</span>
+                  <span class="lang-en">Cold-Fermented Dough</span>
+                </div>
+              </div>
+              <div>
+                <div class="hero__stat-val">01:00</div>
+                <div class="hero__stat-label">
+                  <span class="lang-zh">週末宵夜微醺營業</span>
+                  <span class="lang-en">Weekend Late-Night Open</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 街頭跑馬燈條 -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span>SMASHED DAILY</span><span>✦</span>
+            <span>CALABRIAN HEAT</span><span>✦</span>
+            <span>CHARRED BRUSCHETTA</span><span>✦</span>
+            <span>48H SOURDOUGH</span><span>✦</span>
+            <span>SMOKED NEGRONI</span><span>✦</span>
+            <span>台北東區深夜食堂</span><span>✦</span>
+          </div>
+          <div class="marquee__group">
+            <span>SMASHED DAILY</span><span>✦</span>
+            <span>CALABRIAN HEAT</span><span>✦</span>
+            <span>CHARRED BRUSCHETTA</span><span>✦</span>
+            <span>48H SOURDOUGH</span><span>✦</span>
+            <span>SMOKED NEGRONI</span><span>✦</span>
+            <span>台北東區深夜食堂</span><span>✦</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================================================================
+           品牌故事與三大特色 Story Section
+           ================================================================== -->
+      <section id="story" class="section">
+        <div class="container">
+          <div class="story-grid">
+            <div class="story-media">
+              <img
+                src="./assets/story-flame.jpg"
+                alt="主廚於開放式廚房炙燒料理的現場畫面"
+                loading="lazy"
+              />
+              <div class="story-media__tag">
+                <span class="lang-zh">OPEN KITCHEN · 直火與鐵板的二重奏</span>
+                <span class="lang-en">OPEN KITCHEN · FIRE &amp; IRON</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="section-header" style="margin-bottom: 1.25rem">
+                <span class="eyebrow">
+                  <span class="lang-zh">OUR STORY</span>
+                  <span class="lang-en">OUR STORY</span>
+                </span>
+                <h2 class="section-title">
+                  <span class="lang-zh">當紐約街頭漢堡遇上<br />南義深夜小酒館</span>
+                  <span class="lang-en">BROOKLYN STREETS MEET<br />ITALIAN NIGHT BITES</span>
+                </h2>
+                <p class="section-subtitle">
+                  <span class="lang-zh">
+                    EMBER &amp; DOUGH 由熱愛美式漢堡與義大利料理的主廚團隊創立。我們把講究火候的街頭漢堡，跟適合分食下酒的義式開胃小點、手工短麵放在同一張黑鐵餐桌上。
+                  </span>
+                  <span class="lang-en">
+                    Born from a chef duo obsessed with crisp smash-burger lace and Roman trattoria comfort. No stiff dress codes—just loud music, molten cheese, and serious heat.
+                  </span>
+                </p>
+              </div>
+
+              <div class="story-pillars">
+                <div class="pillar-item">
+                  <span class="pillar-item__num">01</span>
+                  <div>
+                    <div class="pillar-item__title">
+                      <span class="lang-zh">21 天乾式熟成牛絞肉</span>
+                      <span class="lang-en">21-Day Dry-Aged Beef Blend</span>
+                    </div>
+                    <p class="pillar-item__desc">
+                      <span class="lang-zh">每日新鮮現絞牛肩胛與牛胸腹，高溫壓煎出焦糖化脆邊，保留飽滿肉汁。</span>
+                      <span class="lang-en">Ground fresh daily with chuck and brisket for deep beefy crust and juicy center.</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="pillar-item">
+                  <span class="pillar-item__num">02</span>
+                  <div>
+                    <div class="pillar-item__title">
+                      <span class="lang-zh">南義卡拉布里亞辣醬與進口乳酪</span>
+                      <span class="lang-en">Calabrian Chili &amp; Imported Cheeses</span>
+                    </div>
+                    <p class="pillar-item__desc">
+                      <span class="lang-zh">嚴選帕瑪森 Reggiano、新鮮布拉塔起司與辣味 Nduja，讓每道漢堡與義麵層次爆發。</span>
+                      <span class="lang-en">Fresh burrata, aged Parmigiano, and smoky Calabrian nduja spice up every bite.</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="pillar-item">
+                  <span class="pillar-item__num">03</span>
+                  <div>
+                    <div class="pillar-item__title">
+                      <span class="lang-zh">全場黑膠音樂 × 精釀調酒</span>
+                      <span class="lang-en">Vinyl Beats × Craft Aperitifs</span>
+                    </div>
+                    <p class="pillar-item__desc">
+                      <span class="lang-zh">無論是一人下班獨享漢堡，或三五好友點滿一桌義式炸物配內格羅尼都剛剛好。</span>
+                      <span class="lang-en">Perfect for solo counter burgers or sharing arancini and Negronis late into the night.</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           互動式菜單 Menu Section（每張卡片直接寫在 HTML 中，極易修改）
+           ================================================================== -->
+      <section id="menu" class="section menu-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">
+              <span class="lang-zh">INTERACTIVE MENU</span>
+              <span class="lang-en">INTERACTIVE MENU</span>
+            </span>
+            <h2 class="section-title">
+              <span class="lang-zh">暗黑街頭菜單</span>
+              <span class="lang-en">THE NIGHT MENU</span>
+            </h2>
+            <p class="section-subtitle">
+              <span class="lang-zh">切換分類或飲食標籤快速篩選，點擊任一料理卡片可查看大圖、食材故事與過敏原資訊。</span>
+              <span class="lang-en">Filter by category or dietary tags. Tap any dish card to inspect ingredients, pairing notes, and allergens.</span>
+            </p>
+          </div>
+
+          <div class="menu-controls">
+            <!-- 分類頁籤 -->
+            <div class="category-tabs" role="tablist" aria-label="Menu categories">
+              <button type="button" class="cat-tab is-active" data-category-tab="all" role="tab" aria-selected="true">
+                <span class="lang-zh">全部料理</span>
+                <span class="lang-en">All Dishes</span>
+              </button>
+              <button type="button" class="cat-tab" data-category-tab="chef" role="tab" aria-selected="false">
+                <span class="lang-zh">★ 主廚推薦</span>
+                <span class="lang-en">★ Chef's Picks</span>
+              </button>
+              <button type="button" class="cat-tab" data-category-tab="burgers" role="tab" aria-selected="false">
+                <span class="lang-zh">手工漢堡</span>
+                <span class="lang-en">Burgers</span>
+              </button>
+              <button type="button" class="cat-tab" data-category-tab="pasta-pizza" role="tab" aria-selected="false">
+                <span class="lang-zh">義麵與披薩</span>
+                <span class="lang-en">Pasta &amp; Pizza</span>
+              </button>
+              <button type="button" class="cat-tab" data-category-tab="bites" role="tab" aria-selected="false">
+                <span class="lang-zh">開胃小點</span>
+                <span class="lang-en">Italian Bites</span>
+              </button>
+              <button type="button" class="cat-tab" data-category-tab="drinks" role="tab" aria-selected="false">
+                <span class="lang-zh">特調飲品</span>
+                <span class="lang-en">Drinks</span>
+              </button>
+            </div>
+
+            <!-- 飲食標籤複選篩選 -->
+            <div class="tag-filters">
+              <span class="tag-filters__label">
+                <span class="lang-zh">飲食標籤：</span>
+                <span class="lang-en">Dietary Tags:</span>
+              </span>
+              <button type="button" class="tag-pill" data-tag-filter="chef" aria-pressed="false">
+                <span>★</span>
+                <span class="lang-zh">主廚推薦</span>
+                <span class="lang-en">Chef's Pick</span>
+              </button>
+              <button type="button" class="tag-pill" data-tag-filter="spicy" aria-pressed="false">
+                <span>🌶</span>
+                <span class="lang-zh">微辣</span>
+                <span class="lang-en">Spicy</span>
+              </button>
+              <button type="button" class="tag-pill" data-tag-filter="veg" aria-pressed="false">
+                <span>🌿</span>
+                <span class="lang-zh">蔬食可</span>
+                <span class="lang-en">Vegetarian</span>
+              </button>
+              <button type="button" class="tag-pill" data-tag-filter="beef" aria-pressed="false">
+                <span>🥩</span>
+                <span class="lang-zh">含牛肉</span>
+                <span class="lang-en">Beef</span>
+              </button>
+              <button type="button" id="reset-filters-btn" class="tag-reset" hidden>
+                <span class="lang-zh">清除標籤</span>
+                <span class="lang-en">Reset tags</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 菜單卡片網格（若要增減菜色，複製一個 <article class="menu-card"> 即可） -->
+          <div class="menu-grid" id="menu-grid">
+            <!-- 1. 經典雙層粉碎牛堡 -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="burgers"
+              data-tags="chef beef"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/hero-burger.jpg" alt="雙層炭火粉碎牛堡" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--chef">
+                    <span class="lang-zh">主廚推薦</span><span class="lang-en">Chef's Pick</span>
+                  </span>
+                  <span class="dish-badge dish-badge--beef">
+                    <span class="lang-zh">含牛肉</span><span class="lang-en">Beef</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">雙層炭火粉碎牛堡</span>
+                    <span class="lang-en">Double Smash Ember Burger</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 360</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">雙層熟成牛肉餅壓煎出脆邊，夾入雙倍切達起司、焦糖洋蔥與煙燻蒜味秘醬。</span>
+                  <span class="lang-en">Twin dry-aged beef patties with lacy crispy edges, double aged cheddar, charred onions &amp; smoky garlic aioli.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">主廚配方：</span><span class="lang-en">Ingredients: </span></strong>
+                  <span class="lang-zh">21天乾式熟成牛肩肉、烤奶油布里歐麵包、雙倍熟成切達、自家醃漬黃瓜、煙燻辣椒蒜醬，附香脆細薯。</span>
+                  <span class="lang-en">21-day dry-aged chuck &amp; brisket, toasted brioche bun, double sharp cheddar, house pickles, smoky ember sauce. Served with fries.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">過敏原：</span><span class="lang-en">Allergens: </span></strong>
+                  <span class="lang-zh">麩質、乳製品、蛋類</span>
+                  <span class="lang-en">Gluten, Dairy, Egg</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. 黑松露帕瑪森和牛堡 -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="burgers"
+              data-tags="beef"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/burger-gourmet.jpg" alt="黑松露帕瑪森和牛堡" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--beef">
+                    <span class="lang-zh">含牛肉</span><span class="lang-en">Beef</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">黑松露帕瑪森和牛堡</span>
+                    <span class="lang-en">Black Truffle &amp; Parmigiano Burger</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 420</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">厚實多汁漢堡排搭配義大利黑松露美乃滋、24個月帕瑪森脆片與芝麻葉。</span>
+                  <span class="lang-en">Juicy beef patty topped with Umbrian black truffle mayo, 24-month Parmigiano crisp &amp; wild arugula.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">主廚配方：</span><span class="lang-en">Ingredients: </span></strong>
+                  <span class="lang-zh">和牛混合漢堡排、義式黑松露醬、炙燒芳提娜起司、帕瑪森起司薄餅、新鮮芝麻葉、酒醋炒洋蔥。</span>
+                  <span class="lang-en">Wagyu-blend patty, black truffle aioli, melted Fontina, Parmigiano crisp, peppery arugula, balsamic shallots.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">過敏原：</span><span class="lang-en">Allergens: </span></strong>
+                  <span class="lang-zh">麩質、乳製品、蛋類</span>
+                  <span class="lang-en">Gluten, Dairy, Egg</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. 炙燒波特菇布拉塔堡 (蔬食) -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="burgers"
+              data-tags="veg"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/burger-veggie.jpg" alt="炙燒波特菇布拉塔堡" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--veg">
+                    <span class="lang-zh">蔬食可</span><span class="lang-en">Vegetarian</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">炙燒波特菇布拉塔堡</span>
+                    <span class="lang-en">Charred Portobello &amp; Burrata Burger</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 330</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">炭烤多汁大波特菇排夾入鮮奶油布拉塔起司、羅勒青醬與烘烤甜椒。</span>
+                  <span class="lang-en">Char-grilled marinated portobello cap with creamy burrata, basil pesto &amp; roasted sweet peppers.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">主廚配方：</span><span class="lang-en">Ingredients: </span></strong>
+                  <span class="lang-zh">整朵直火波特菇（不含五辛亦可客製）、半顆新鮮布拉塔起司、松子羅勒青醬、焦糖紅椒、芝麻葉。</span>
+                  <span class="lang-en">Whole fire-charred portobello, fresh creamy burrata, Genoa basil pesto, roasted bell pepper, arugula.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">過敏原：</span><span class="lang-en">Allergens: </span></strong>
+                  <span class="lang-zh">麩質、乳製品、堅果（松子）</span>
+                  <span class="lang-en">Gluten, Dairy, Tree Nuts (Pine nuts)</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. 辣味卡拉布里亞肉醬水管麵 -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="pasta-pizza"
+              data-tags="chef spicy beef"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/pasta-ragu.jpg" alt="辣味卡拉布里亞肉醬水管麵" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--chef">
+                    <span class="lang-zh">主廚推薦</span><span class="lang-en">Chef's Pick</span>
+                  </span>
+                  <span class="dish-badge dish-badge--spicy">
+                    <span class="lang-zh">微辣</span><span class="lang-en">Spicy</span>
+                  </span>
+                  <span class="dish-badge dish-badge--beef">
+                    <span class="lang-zh">含牛肉</span><span class="lang-en">Beef</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">辣味卡拉布里亞水管麵</span>
+                    <span class="lang-en">Spicy Calabrian Rigatoni</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 380</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">彈牙粗管麵巴滿慢燉辣味牛頰肉醬與南義紅辣椒油，撒上現刨羊奶起司。</span>
+                  <span class="lang-en">Al dente rigatoni glazed in slow-braised spicy beef ragu, Calabrian chili &amp; grated Pecorino Romano.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">主廚配方：</span><span class="lang-en">Ingredients: </span></strong>
+                  <span class="lang-zh">銅模手工粗管麵、聖馬札諾番茄、6小時紅酒燉牛頰、卡拉布里亞辣椒碎、羅勒葉、佩科里諾羊奶起司。</span>
+                  <span class="lang-en">Bronze-die rigatoni, San Marzano tomato, 6-hour braised beef cheek, Calabrian chili, fresh basil, Pecorino.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">過敏原：</span><span class="lang-en">Allergens: </span></strong>
+                  <span class="lang-zh">麩質、乳製品</span>
+                  <span class="lang-en">Gluten, Dairy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. 瑪格麗特水牛乳酪酸種披薩 (蔬食) -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="pasta-pizza"
+              data-tags="chef veg"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/pizza-artisan.jpg" alt="瑪格麗特水牛乳酪酸種披薩" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--chef">
+                    <span class="lang-zh">主廚推薦</span><span class="lang-en">Chef's Pick</span>
+                  </span>
+                  <span class="dish-badge dish-badge--veg">
+                    <span class="lang-zh">蔬食可</span><span class="lang-en">Vegetarian</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">焦香布拉塔酸種披薩</span>
+                    <span class="lang-en">Blistered Burrata Sourdough Pizza</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 440</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">48小時發酵豹紋餅皮，鋪上水牛乳酪、酸甜番茄底醬、初榨橄欖油與九層塔。</span>
+                  <span class="lang-en">48-hour sourdough crust with blistered leopard spots, San Marzano tomato, buffalo mozzarella &amp; basil.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">主廚配方：</span><span class="lang-en">Ingredients: </span></strong>
+                  <span class="lang-zh">拿坡里00號麵粉酸種麵糰、水牛莫札瑞拉、手壓聖馬札諾番茄、特級初榨橄欖油、海鹽、新鮮羅勒。</span>
+                  <span class="lang-en">Tipo 00 sourdough crust, Mozzarella di Bufala, crushed San Marzano tomatoes, cold-pressed EVOO, sea salt.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">過敏原：</span><span class="lang-en">Allergens: </span></strong>
+                  <span class="lang-zh">麩質、乳製品</span>
+                  <span class="lang-en">Gluten, Dairy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. 黑松露海鹽脆薯 (蔬食) -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="bites"
+              data-tags="veg"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/bites-fries.jpg" alt="黑松露海鹽脆薯" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--veg">
+                    <span class="lang-zh">蔬食可</span><span class="lang-en">Vegetarian</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">黑松露帕瑪森脆薯</span>
+                    <span class="lang-en">Black Truffle &amp; Parmigiano Fries</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 220</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">雙重酥炸金黃細薯拌入白松露油、現刨帕瑪森起司雪與巴西里碎。</span>
+                  <span class="lang-en">Twice-cooked shoestring fries tossed in white truffle oil, Parmigiano snow &amp; fresh parsley.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">主廚配方：</span><span class="lang-en">Ingredients: </span></strong>
+                  <span class="lang-zh">帶皮馬鈴薯、義大利白松露橄欖油、帕瑪森起司、Maldon 片狀海鹽、主廚蒜味沾醬。</span>
+                  <span class="lang-en">Skin-on potatoes, Italian truffle olive oil, grated Parmigiano, Maldon sea salt, roasted garlic dip.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">過敏原：</span><span class="lang-en">Allergens: </span></strong>
+                  <span class="lang-zh">乳製品、蛋類（沾醬）</span>
+                  <span class="lang-en">Dairy, Egg (dipping sauce)</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. 炙烤酸種辣味番茄普切塔 (蔬食 + 微辣) -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="bites"
+              data-tags="chef veg spicy"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/bites-bruschetta.jpg" alt="炙烤酸種辣味番茄普切塔" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--chef">
+                    <span class="lang-zh">主廚推薦</span><span class="lang-en">Chef's Pick</span>
+                  </span>
+                  <span class="dish-badge dish-badge--spicy">
+                    <span class="lang-zh">微辣</span><span class="lang-en">Spicy</span>
+                  </span>
+                  <span class="dish-badge dish-badge--veg">
+                    <span class="lang-zh">蔬食可</span><span class="lang-en">Vegetarian</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">炙烤酸種辣番茄普切塔</span>
+                    <span class="lang-en">Charred Chili Tomato Bruschetta</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 240</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">直火炭烤酸種麵包刷上大蒜橄欖油，鋪滿傳家寶番茄丁、微辣紅椒油與嫩葉。</span>
+                  <span class="lang-en">Fire-charred garlic sourdough piled high with heirloom tomatoes, microgreens &amp; Calabrian chili oil.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">主廚配方：</span><span class="lang-en">Ingredients: </span></strong>
+                  <span class="lang-zh">自家烘焙芝麻酸種麵包、鮮切牛番茄與聖女番茄、卡拉布里亞辣橄欖油、巴薩米克陳醋、微菜苗。</span>
+                  <span class="lang-en">House-baked sesame sourdough, diced heirloom tomatoes, Calabrian chili olive oil, aged balsamic, microgreens.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">過敏原：</span><span class="lang-en">Allergens: </span></strong>
+                  <span class="lang-zh">麩質、芝麻（純素可用）</span>
+                  <span class="lang-en">Gluten, Sesame (Vegan friendly)</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. 煙燻血橙內格羅尼 -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="drinks"
+              data-tags="chef"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/drink-negroni.jpg" alt="煙燻血橙內格羅尼" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--chef">
+                    <span class="lang-zh">主廚推薦</span><span class="lang-en">Chef's Pick</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">煙燻血橙內格羅尼</span>
+                    <span class="lang-en">Smoked Blood Orange Negroni</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 340</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">義式經典苦甜調酒以蘋果木煙燻，柑橘苦韻完美平衡漢堡濃郁肉脂。</span>
+                  <span class="lang-en">Classic gin, Campari &amp; sweet vermouth smoked over applewood with charred blood orange peel.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">酒單筆記：</span><span class="lang-en">Tasting Notes: </span></strong>
+                  <span class="lang-zh">倫敦琴酒、金巴利苦酒、紅香艾酒、炙烤血橙片與迷迭香煙燻。</span>
+                  <span class="lang-en">London Dry Gin, Campari, Carpano Antica Formula, charred blood orange, rosemary smoke.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">備註：</span><span class="lang-en">Note: </span></strong>
+                  <span class="lang-zh">含酒精飲品 · 禁止酒駕</span>
+                  <span class="lang-en">Contains alcohol (21% ABV). Please drink responsibly.</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 9. 西西里血橙氣泡特調 (無酒精/蔬食) -->
+            <article
+              class="menu-card"
+              tabindex="0"
+              role="button"
+              data-category="drinks"
+              data-tags="veg"
+            >
+              <div class="menu-card__media">
+                <img src="./assets/drink-citrus.jpg" alt="西西里血橙氣泡特調" loading="lazy" />
+                <div class="menu-card__badges">
+                  <span class="dish-badge dish-badge--veg">
+                    <span class="lang-zh">蔬食 / 無酒精</span><span class="lang-en">Zero-Proof</span>
+                  </span>
+                </div>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <h3 class="menu-card__title">
+                    <span class="lang-zh">西西里血橙氣泡特調</span>
+                    <span class="lang-en">Sicilian Blood Orange Spritz</span>
+                  </h3>
+                  <span class="menu-card__price">NT$ 190</span>
+                </div>
+                <p class="menu-card__desc">
+                  <span class="lang-zh">新鮮血橙原汁搭配迷迭香糖漿與氣泡礦泉水，清爽解膩首選。</span>
+                  <span class="lang-en">Fresh blood orange juice, rosemary shrub &amp; sparkling mineral water. Crisp, bright, zero-proof.</span>
+                </p>
+                <div class="menu-card__footer">
+                  <span>
+                    <span class="lang-zh">點擊查看食材細節</span>
+                    <span class="lang-en">View dish details</span>
+                  </span>
+                  <span aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="menu-card__detail">
+                <div>
+                  <strong><span class="lang-zh">飲品內容：</span><span class="lang-en">Ingredients: </span></strong>
+                  <span class="lang-zh">西西里血橙汁、自製迷迭香檸檬醋糖漿、聖沛黎洛氣泡水、炙烤橙片。</span>
+                  <span class="lang-en">Sicilian blood orange, house rosemary citrus shrub, San Pellegrino sparkling water.</span>
+                </div>
+                <div>
+                  <strong><span class="lang-zh">備註：</span><span class="lang-en">Note: </span></strong>
+                  <span class="lang-zh">無酒精、純素可用</span>
+                  <span class="lang-en">Non-alcoholic &amp; 100% vegan friendly.</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 查無結果提示 -->
+          <div id="menu-empty" class="menu-empty" hidden>
+            <p style="margin-bottom: 1rem">
+              <span class="lang-zh">沒有符合目前篩選條件的料理，試著調整分類或標籤吧！</span>
+              <span class="lang-en">No dishes match your active filters. Try resetting your tags!</span>
+            </p>
+            <button type="button" id="reset-empty-btn" class="btn btn--outline btn--sm">
+              <span class="lang-zh">顯示全部菜單</span>
+              <span class="lang-en">Show All Dishes</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           主廚推薦活動 & 顧客評價 Specials & Reviews Section
+           ================================================================== -->
+      <section id="specials" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">
+              <span class="lang-zh">SPECIALS &amp; STREET CRED</span>
+              <span class="lang-en">SPECIALS &amp; STREET CRED</span>
+            </span>
+            <h2 class="section-title">
+              <span class="lang-zh">深夜限定活動與真實口碑</span>
+              <span class="lang-en">LATE NIGHT DROPS &amp; REVIEWS</span>
+            </h2>
+          </div>
+
+          <div class="specials-layout">
+            <div class="event-cards">
+              <article class="event-card">
+                <span class="event-card__tag">
+                  <span class="lang-zh">週三限定 · WEDNESDAY DROP</span>
+                  <span class="lang-en">WEDNESDAY DROP</span>
+                </span>
+                <h3 class="event-card__title">
+                  <span class="lang-zh">隱藏版三層炭火牛堡之夜</span>
+                  <span class="lang-en">Secret Triple-Smash Night</span>
+                </h3>
+                <div class="event-card__meta">
+                  <span class="lang-zh">每週三 18:00 起 · 每日限量 30 份</span>
+                  <span class="lang-en">Every Wednesday from 18:00 · Limited to 30 Burgers</span>
+                </div>
+                <p class="event-card__desc">
+                  <span class="lang-zh">不在常駐菜單上的週三極厚版本：三層乾式熟成牛排肉餅搭配煙燻骨髓奶油醬，售完為止。</span>
+                  <span class="lang-en">Off-menu midweek drop featuring three dry-aged patties glazed in roasted bone-marrow butter. While supplies last.</span>
+                </p>
+              </article>
+
+              <article class="event-card">
+                <span class="event-card__tag">
+                  <span class="lang-zh">週五至週六 · LATE NIGHT HOUR</span>
+                  <span class="lang-en">FRI &amp; SAT LATE NIGHT</span>
+                </span>
+                <h3 class="event-card__title">
+                  <span class="lang-zh">黑膠 DJ × 內格羅尼雙杯優惠</span>
+                  <span class="lang-en">Vinyl DJ &amp; Negroni Late Hour</span>
+                </h3>
+                <div class="event-card__meta">
+                  <span class="lang-zh">21:30 – 00:30 · 現場黑膠播音</span>
+                  <span class="lang-en">21:30 – 00:30 · Live Vinyl Sets</span>
+                </div>
+                <p class="event-card__desc">
+                  <span class="lang-zh">週末夜 9:30 後點任兩款義式開胃小點，煙燻血橙內格羅尼第二杯享半價，搭配台北獨立 DJ 黑膠選曲。</span>
+                  <span class="lang-en">Order any two Italian bites after 9:30 PM and get your second Smoked Negroni 50% off alongside live vinyl sets.</span>
+                </p>
+              </article>
+            </div>
+
+            <div class="reviews-box">
+              <div class="reviews-box__header">
+                <div>
+                  <div style="font-family: var(--font-heading); font-weight: 700; font-size: 1.05rem">
+                    <span class="lang-zh">食客真實評價</span>
+                    <span class="lang-en">Guest Reviews</span>
+                  </div>
+                  <div style="font-size: 0.82rem; color: var(--text-secondary)">
+                    <span class="lang-zh">來自 480+ 筆在地食評</span>
+                    <span class="lang-en">Based on 480+ local diners</span>
+                  </div>
+                </div>
+                <div class="reviews-score">
+                  <strong>4.9</strong>
+                  <span style="color: var(--text-muted); font-size: 0.85rem">/ 5.0</span>
+                </div>
+              </div>
+
+              <blockquote class="review-item">
+                <div class="review-item__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="review-item__quote">
+                  <span class="lang-zh">「粉碎牛堡邊緣脆得像培根一樣，一口咬下去肉汁直接爆開，配辣味水管麵完全停不下來。」</span>
+                  <span class="lang-en">“The smash burger crust is unreal—crispy lacy edges with a ridiculously juicy center. Pair it with the Calabrian rigatoni.”</span>
+                </p>
+                <footer class="review-item__author">— Kevin H. · Taipei Foodie</footer>
+              </blockquote>
+
+              <blockquote class="review-item">
+                <div class="review-item__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <p class="review-item__quote">
+                  <span class="lang-zh">「暗黑工業風搭配暖橘燈光超有氣氛，辣番茄酸種普切塔配煙燻內格羅尼，是東區週末聚會新歡！」</span>
+                  <span class="lang-en">“Moody dark vibes, great music, and the charred chili bruschetta with a smoked Negroni is addictive. Hands down my favorite late-night spot.”</span>
+                </p>
+                <footer class="review-item__author">— Mia Chen · Local Guide</footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           門市資訊與交通 Location & Hours Section
+           ================================================================== -->
+      <section id="visit" class="section menu-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">
+              <span class="lang-zh">LOCATION &amp; HOURS</span>
+              <span class="lang-en">LOCATION &amp; HOURS</span>
+            </span>
+            <h2 class="section-title">
+              <span class="lang-zh">門市資訊與交通位置</span>
+              <span class="lang-en">FIND US IN THE ALLEY</span>
+            </h2>
+          </div>
+
+          <div class="visit-grid">
+            <div class="visit-card">
+              <div class="visit-row">
+                <span class="visit-row__label">
+                  <span class="lang-zh">餐廳地址</span>
+                  <span class="lang-en">Address</span>
+                </span>
+                <div class="visit-row__value">
+                  <span class="lang-zh">台北市大安區忠孝東路四段 181 巷 35 弄 12 號（示範地址）</span>
+                  <span class="lang-en">No. 12, Alley 35, Lane 181, Sec. 4, Zhongxiao E. Rd., Da'an Dist., Taipei</span>
+                </div>
+                <div class="visit-row__sub">
+                  <span class="lang-zh">捷運忠孝敦化站 2 號出口步行約 4 分鐘</span>
+                  <span class="lang-en">4 min walk from MRT Zhongxiao Dunhua Exit 2</span>
+                </div>
+              </div>
+
+              <div class="visit-row">
+                <span class="visit-row__label">
+                  <span class="lang-zh">營業時間</span>
+                  <span class="lang-en">Opening Hours</span>
+                </span>
+                <div class="visit-row__value">
+                  <span class="lang-zh">週二至週四：17:30 – 23:30</span>
+                  <span class="lang-en">Tue – Thu: 17:30 – 23:30</span>
+                </div>
+                <div class="visit-row__value">
+                  <span class="lang-zh">週五至週日：12:00 – 15:00 / 17:30 – 01:00</span>
+                  <span class="lang-en">Fri – Sun: 12:00 – 15:00 / 17:30 – 01:00</span>
+                </div>
+                <div class="visit-row__sub">
+                  <span class="lang-zh">每週一公休 · 最後點餐為打烊前 45 分鐘</span>
+                  <span class="lang-en">Closed Mondays · Last kitchen order 45 mins before close</span>
+                </div>
+              </div>
+
+              <div class="visit-row">
+                <span class="visit-row__label">
+                  <span class="lang-zh">聯絡電話 &amp; 社群</span>
+                  <span class="lang-en">Phone &amp; Social</span>
+                </span>
+                <div class="visit-row__value">
+                  <a href="tel:+886227771212" style="color: var(--accent-gold); font-weight: 700">
+                    02-2777-1212
+                  </a>
+                </div>
+                <div class="visit-row__sub">
+                  Instagram: @emberanddough.taipei · hello@emberanddough.example
+                </div>
+              </div>
+            </div>
+
+            <div class="map-frame">
+              <iframe
+                title="EMBER & DOUGH Location Map"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Zhongxiao%20Dunhua%20Station%20Taipei&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              ></iframe>
+              <div class="map-frame__overlay">
+                <a
+                  href="https://maps.google.com/?q=Zhongxiao+Dunhua+Station+Taipei"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary btn--sm"
+                >
+                  <span class="lang-zh">開啟 Google 地圖導航</span>
+                  <span class="lang-en">Open in Google Maps</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================================
+         頁尾 Footer
+         ==================================================================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="brand-logo">
+          <span class="brand-logo__mark">E&amp;D</span>
+          <span class="brand-logo__text">
+            <span class="brand-logo__name">EMBER &amp; DOUGH</span>
+            <span class="brand-logo__sub">
+              <span class="lang-zh">街頭漢堡 × 義式餐酒小館</span>
+              <span class="lang-en">STREET BURGERS × ITALIAN BITES</span>
+            </span>
+          </span>
+        </div>
+
+        <div class="footer-links">
+          <a href="#story"><span class="lang-zh">品牌故事</span><span class="lang-en">Story</span></a>
+          <a href="#menu"><span class="lang-zh">互動菜單</span><span class="lang-en">Menu</span></a>
+          <a href="#specials"><span class="lang-zh">限定活動</span><span class="lang-en">Specials</span></a>
+          <a href="#visit"><span class="lang-zh">門市位置</span><span class="lang-en">Location</span></a>
+        </div>
+
+        <div class="footer-copy">
+          © 2026 EMBER &amp; DOUGH.
+          <span class="lang-zh">示範網站 · 可直接於 index.html 替換店名與菜單</span>
+          <span class="lang-en">Demo Template · Edit content directly in index.html</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ====================================================================
+         菜色大圖詳細介紹彈窗 Dish Detail Modal
+         ==================================================================== -->
+    <div
+      id="dish-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-dialog">
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="關閉視窗">
+          ✕
+        </button>
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <div id="modal-badges" class="modal-badges"></div>
+          <div class="modal-header">
+            <h3 id="modal-title" class="modal-title"></h3>
+            <span id="modal-price" class="modal-price"></span>
+          </div>
+          <p id="modal-desc" class="modal-desc"></p>
+          <div id="modal-extra" class="modal-extra"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
